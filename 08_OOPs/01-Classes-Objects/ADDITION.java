@@ -6,7 +6,7 @@ class Add
 	int a,b;
 	void acceptinput()
 	{
-		System.out.println("Enter 2 values : ");
+		System.out.println("Enter 2 values : "); // User Inpute In Addition Programm
 		a = xyz.nextInt();
 		b = xyz.nextInt();
 	}
